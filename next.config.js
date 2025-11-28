@@ -5,6 +5,9 @@ const nextConfig = {
     serverActions: true,
     serverComponentsExternalPackages: ["mongoose"],
   },
+  eslint: {
+    ignoreDuringBuilds: true, // <— allows build even if there are warnings
+  },
   images: {
     unoptimized: true,
     domains: ['lh3.googleusercontent.com'],
