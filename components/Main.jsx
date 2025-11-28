@@ -1,7 +1,7 @@
 'use client'
 import React from 'react';
 import Image from "next/image";
-import { FiArrowDownCircle, FiFacebook } from "react-icons/fi";
+import { FiArrowDownCircle} from "react-icons/fi";
 import { useRouter } from 'next/navigation'
 
 export default function Main() {
