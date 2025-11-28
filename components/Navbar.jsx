@@ -10,10 +10,6 @@ import {
 } from "react-icons/ai";
 import { FaRegHeart } from "react-icons/fa";
 import { HiMenuAlt2 } from "react-icons/hi";
-import { IoMailUnreadOutline } from "react-icons/io5";
-import { PiTelegramLogo } from "react-icons/pi";
-import { SlSocialInstagram } from "react-icons/sl";
-import { FiFacebook } from "react-icons/fi";
 import { CgLogIn } from "react-icons/cg";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WIshlistContext";
